@@ -2,7 +2,6 @@
 - [各部名称](https://github.com/nigameme/Manual11/wiki#各部名称)
 - [使い方](https://github.com/nigameme/Manual11/wiki#使い方)
 - [注意事項](https://github.com/nigameme/Manual11/wiki#注意事項)
-- [事前準備](https://github.com/nigameme/Manual11/wiki#事前準備)
 - [自動化機能](https://github.com/nigameme/Manual11/wiki#自動化機能)
 
 ## 各部名称
