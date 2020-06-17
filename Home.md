@@ -1,3 +1,6 @@
+- お問い合わせはこちらまで  
+midnightshark1123@gmail.com
+
 ## 目次
 - [各部名称](https://github.com/nigameme/Manual11/wiki#各部名称)
 - [使い方](https://github.com/nigameme/Manual11/wiki#使い方)
@@ -91,5 +94,3 @@ TVモードで使用する場合は、ドックに接続します。
 23. [[ワット回収]]
 24. [[IDくじ回収]]
 
-- お問い合わせはこちらまで  
-midnightshark1123@gmail.com
