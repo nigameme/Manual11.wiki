@@ -1,4 +1,4 @@
-[お問い合わせ]
+[[お問い合わせ]]
 
 ## 目次
 - [各部名称](https://github.com/nigameme/Manual11/wiki#各部名称)
