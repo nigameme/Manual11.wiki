@@ -1,5 +1,4 @@
-自動化装置の更新サービスを開始致しました。  
-[こちら](https://auctions.yahoo.co.jp/seller/minoru_0873)からご注文頂けます。
+
 ## 目次
 - [各部名称](https://github.com/nigameme/Manual11/wiki#各部名称)
 - [使い方](https://github.com/nigameme/Manual11/wiki#使い方)
